@@ -1,0 +1,46 @@
+SMS Seed Accounts
+=================
+
+Semua akun seed berikut memakai password:
+password
+
+Admin
+-----
+1. admin1@sms.com
+2. admin2@sms.com
+
+Operator Prodi
+--------------
+1. operator1@sms.com
+2. operator2@sms.com
+
+Mahasiswa
+---------
+1. mahasiswa1@sms.com
+2. mahasiswa2@sms.com
+
+Dosen Penguji
+-------------
+1. dosen-penguji1@sms.com
+2. dosen-penguji2@sms.com
+
+Dosen Pembimbing
+----------------
+1. dosen-pembimbing1@sms.com
+2. dosen-pembimbing2@sms.com
+
+Kaprodi
+-------
+1. kaprodi1@sms.com
+2. kaprodi2@sms.com
+
+Staff
+-----
+1. staff1@sms.com
+2. staff2@sms.com
+
+Catatan
+-------
+Seeder ada di database/seeders/DatabaseSeeder.php.
+Jalankan ulang dengan:
+php artisan migrate:fresh --seed

@@ -1,0 +1,25 @@
+@layer base {
+  :root {
+    --color-primary-navy: #0F172A;
+    --color-primary-blue: #2563EB;
+    --color-light-blue: #DBEAFE;
+    --color-background: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-border: #E2E8F0;
+    --color-text-primary: #0F172A;
+    --color-text-secondary: #64748B;
+
+    /* Status Colors */
+    --color-success: #10B981; /* hijau */
+    --color-warning: #F59E0B; /* kuning */
+    --color-danger: #EF4444; /* merah */
+    --color-info: #3B82F6; /* biru */
+    --color-analytics: #8B5CF6; /* ungu */
+    --color-disabled: #94A3B8; /* abu-abu */
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+  }
+}

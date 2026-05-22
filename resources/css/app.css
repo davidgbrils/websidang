@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import './sms-theme.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-primary-navy: var(--color-primary-navy);
+    --color-primary-blue: var(--color-primary-blue);
+    --color-light-blue: var(--color-light-blue);
+    --color-surface: var(--color-surface);
+    --color-border: var(--color-border);
+    --color-text-primary: var(--color-text-primary);
+    --color-text-secondary: var(--color-text-secondary);
+    
+    --color-success: var(--color-success);
+    --color-warning: var(--color-warning);
+    --color-danger: var(--color-danger);
+    --color-info: var(--color-info);
+    --color-analytics: var(--color-analytics);
+    --color-disabled: var(--color-disabled);
+}
